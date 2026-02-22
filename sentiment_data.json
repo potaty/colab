@@ -1,0 +1,2502 @@
+[
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "浪费",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "粗糙",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "差评",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "烂",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "物流慢得要命，等了一周",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "服务器经常炸",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "普通，没有特别",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "团队氛围不错",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "价格贵",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不差也不好",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "品质不错，包装也很精美",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "性能优越",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "退了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "优秀",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "没什么特别",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "抱怨",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "大坑",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "味道很好，下次还来",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "慢",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "电影太失望了，剧情拖沓",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "治愈",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "这个app很好用，界面简洁",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "服务态度很好，客服很耐心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "专业",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "后悔死了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "正常",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "写了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "没让我失望",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "保暖效果好",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "差评",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "界面美观",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "买了东西",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "歌词很触动心弦",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "副作用很大",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "高效",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "看了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "便宜好用",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "过得去",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "给力",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "差",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "失望",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "少",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不理人",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "咨询",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "明白",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "温度适宜",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "业界良心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "做不做",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "配乐也很棒",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "听了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "流畅",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "态度热情",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "浪漫",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不值",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "操作流畅",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "值得",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "月度总结",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "五星好评",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "响应迅速",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不会推荐",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "舒适",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "进行了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "有进步空间",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "考虑一下",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "换了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "游戏太氪金",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "外观时尚",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "用心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "演技尴尬",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "看了电影",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "bug太多",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "能用了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "晚上",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "多少",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不耐用",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "内容空洞",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "来不来",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "用了几天就坏了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "收到",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "根本不实用",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "太喜欢了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "基本满足",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "餐厅美食很地道",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "及格水平",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "知道了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "酒店位置好，房间干净",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "满足需求",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "中午",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "可以接受",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "敷衍",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "调了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不好吃",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不值",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "做工精细",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "续航差",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "面试",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "卡顿",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "准确率高",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "拖延",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "放心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "闹",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "高端",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "挤",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "晕",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "热",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "要不要",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "质感",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "回购",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "投诉",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "及格",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "看到了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "做了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "去不去",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "送到了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "改了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "推诿",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "复杂",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "推诿",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "新鲜",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "舒适度高",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "再也不来了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "朋友聚会很开心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "普通",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "广告太多",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "需要改进",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "这周工作计划",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "现在几点",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "性价比很高，强烈推荐",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "能不能",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "骗钱",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "吃了饭",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "延迟",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不耐烦",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "脏",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "物流很快，第二天就到了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "就那样",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "很舒服，穿着很合适",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "温暖",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "和其他差不多",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "分量足",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "效果立竿见影",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "梦想成真",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "划算",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "设计精美",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "做了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "臭",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "物超所值",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "开会",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "终于等到你",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "按计划",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "天气晴",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "冷漠",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "干货满满",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "凑合",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "必备",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "困",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "都行",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "听歌",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "错漏",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "完美",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "等等看",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "无所谓",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "超值",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "心情不好",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "了解了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "体验极佳",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "知道了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "出色",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "今天是几号",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "颜值高",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "游戏很好玩，关卡设计有趣",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "真心推荐",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "达到要求",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "瑕疵",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "方便快捷",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "远",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "臭",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "今天心情很好，阳光明媚",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不算贵",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "经久耐用",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "垃圾",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "感动",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "卡顿发热",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "欺骗",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "没什么特别",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "app总是闪退",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "下班",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "完美",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "手机流畅，拍照清晰",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "修了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "处理及时",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "种草",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "客服态度太差了，根本不想解决问题",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "面膜很好用，皮肤变好了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "温馨",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "干净",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "电脑性能强大",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "还行",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "功能强大",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "去了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "态度差",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "超出预期，非常喜欢",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "讲解详细",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "白花钱",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "还行",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "卖了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "按流程",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "看了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "同事很帮忙",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "骗人",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "优秀",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "还行",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "劣质",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "很棒",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "烦",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "谁买谁傻",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "一共有多少",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "文章很有深度",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "无功无过",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "旅游景点很美，不虚此行",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "太激动了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "加班太多",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "正常水平",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "服务态度恶劣",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "太差",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "能凑合",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "正常",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "价格合理",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "哭",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "用了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "放假了，好放松",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "那个服务",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "收到",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "耳机音质很好",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "还行",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "收到时巳经坏了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "价格在这",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "会不会",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不专业",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "到了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "一般般吧",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "烂",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "乏味",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "怎么",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "拖延",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "书写得乱",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "废物",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "廉价",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "考虑",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "完了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不卫生",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "现在",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "慢",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不好用",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不准",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "虚假",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "问了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "工资太低",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "宰客",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "卫生",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "修了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "稳定可靠",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "皮肤过敏了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "亏了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "用上了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "方案又被退了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "骗人",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "质量太差了，完全不值这个价",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "味道很奇怪，难以下咽",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "智能便捷",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "感恩",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "睡了个好觉",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "智能",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "同事太烦人",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "太香了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "质量过硬",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "掉线",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "变质",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "一般",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不理",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "收获很大",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "难用",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "服务周到",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "说了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不值",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "难看",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "大气",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "风不大",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "非常好用，巳经回购好几次了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "老板人很好",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "尚可",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "配乐难听",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "老师讲得很好，学到很多",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "可以",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "惊喜",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "吵",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "经验丰富",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "诚意",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "还行吧，一般般",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "就那样",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "难吃",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "满满的幸福",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不好说",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "再决定",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "这本书写得真好，受益匪浅",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "课程内容很实用",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "点赞",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "下次还来",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "健身效果不错",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "买到喜欢的东西，好开心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "省钱",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "有待提高",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "被宰",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "问题彻底解决了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "透气性好",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "安心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "看情况",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "贴心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "这个产品",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "观望",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "马马虎虎",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "买的值了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "符合预期",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "确认",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "耽误",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "翻译错误多",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不容错过",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不值",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "美味",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "交智商税",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "完全后悔购买",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "行不行",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "在哪里",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "没什么问题",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "答了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "明白",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "无聊",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不推荐",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "吃不吃",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "高大上",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "就这样",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "吐槽",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "感动到哭",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "坑人",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "偏",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "烦死了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "酒店设施老旧",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "收到了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "询问",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "行吗",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "走心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "电影非常精彩，剧情紧凑",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "一般化",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不新鲜",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "bug",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "好的",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "怎么做",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "用起来很顺手，推荐",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "超出想象",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "很有帮助",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "被老板骂了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "环境不错，服务周到",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "什么意思",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "工作顺利，效率很高",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "信赖",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "爱了爱了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "收获满满的一天",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "一点用都没有",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "吵",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "常坏",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "再说",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "乱",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "完成了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "废物",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "买了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "口味独特",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "白花钱",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "跑步",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "续航太差",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "漏",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "必买",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "稳定",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "今天周三",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "勉强可以",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "断网",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "简单易用",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "想想",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "值得一去",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "差",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "收到",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "失望",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "推荐",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "中规中矩",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "欺骗",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "麻烦",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "环境脏乱差",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "培训",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "休息",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "闪退",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "迟延",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "可以用",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "通俗易懂",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "美好的一天",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "周二",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "上手快",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "食材新鲜",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "难找",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "还好",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "还有提升",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "坑爹",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "为什么",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "很喜欢",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "产品难用",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "丰富",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "经济实惠",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "和图片完全不一样",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "迟到被扣钱",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "价格合适",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "在不在",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "缺陷",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "气候宜人",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "非常好",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "识别快速",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "维权",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "怎么说呢",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "浪费钱",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "人性化",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "难用",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "方便",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "太差了",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "人性化",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "说得过去",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "冷漠",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "这个产品太棒了，质量非常好，值得购买",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "良心",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "钱没白花",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "早上",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "普通",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "敷衍",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "观望",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "音乐会现场很震撼",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "差不多",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "回购",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "整洁",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "食物不新鲜",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "过时",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "清晰",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "难闻",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "还行吧",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "风景优美",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "东西收到了，很满意",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "落后",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "累",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "分量少",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "太贴心了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "换了",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "坑爹",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "怒",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "展览很值得一看",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "吵",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "几个",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "内容丰富",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "卡",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "没有",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "景点很无聊",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "有",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "太赞了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "贵",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "难跟上",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "是不是",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "随便",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不稳",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "这件事",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "演技炸裂，太喜欢了",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "解决方案很有效",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "这是第几天",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不满",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "了解",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "按要求",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "专业可靠",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "功能太少",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "一点效果都没有",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "工作压力好大",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "不负责",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "看书",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "性价比一般",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "品质上乘",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "黑心",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "超级棒",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "暖暖的",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "实用",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "地道",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "单调",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "性价比之王",
+    "output": "正面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "耗电",
+    "output": "负面"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "没什么感觉",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "看下",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "上班",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "怎么用",
+    "output": "中性"
+  },
+  {
+    "instruction": "判断以下文本的情感是正面、负面还是中性",
+    "input": "后悔",
+    "output": "负面"
+  }
+]
